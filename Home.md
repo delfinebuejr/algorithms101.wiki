@@ -6,7 +6,7 @@ Welcome to the algorithms101 wiki!
 1. [What is an algorithm?](#what-is-an-algorithm)
 1. [What is a data structure?](#data-structure)
 1. [Algorithm Exercises](#algorithm-exercies)
-  * [Binary Search](#binary-search)
+   * [Binary Search](#binary-search)
 
 # Purpose
 
